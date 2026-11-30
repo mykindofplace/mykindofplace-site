@@ -394,6 +394,8 @@ table.compare { width: 100%; border-collapse: separate; border-spacing: 0; font-
 .vbox.skip h4 { color: var(--cost); }
 .vbox p { margin: 0; }
 .src-line { font-size: 0.875rem; color: var(--ink3); margin-top: 1.5rem; max-width: 56rem; }
+.src-line summary { cursor: pointer; color: var(--ink2); font-weight: 500; inline-size: fit-content; min-block-size: 1.5rem; padding-block: 0.25rem; }
+.src-line p { margin: 0.5rem 0 0; }
 .src-line a { color: var(--ink2); }
 .src-line .zc { color: var(--ink2); font-weight: 500; }
 
@@ -460,5 +462,5 @@ details.transcript[open] summary { border-bottom: 1px solid var(--rule); }
 }
 @media print {
   .masthead nav, .toc, .facade .play { display: none; }
-  details.transcript > *:not(summary) { display: block; }
+  details.transcript > *:not(summary), details.src-line > *:not(summary) { display: block; }
 }
