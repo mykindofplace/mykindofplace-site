@@ -4,30 +4,60 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Kind of Place</title>
-<meta name="description" content="Impartial, cited data on where to live. Every number in every video, with its source.">
+<meta name="description" content="Impartial, cited data on where to live. Each video gets a page with its numbers, comparisons and every source behind them.">
+<link rel="canonical" href="https://mykindof.place/">
 <meta name="color-scheme" content="dark">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,SOFT,wght@9..144,42,600&family=DM+Sans:wght@400;600&display=swap">
-<style>
-  :root { --bg:#0C1C18; --ink:#F3EFE6; --ink2:#B7CBC2; --accent:#E2B862; }
-  * { box-sizing: border-box; }
-  html { background: var(--bg); color: var(--ink); }
-  body { margin: 0; min-height: 100dvh; display: grid; place-items: center; padding: 2rem 1rem;
-         font: 400 1.125rem/1.55 "DM Sans", system-ui, sans-serif; }
-  main { max-width: 38rem; }
-  h1 { font: 600 clamp(2.25rem, 7vw, 3.5rem)/1.05 Fraunces, Georgia, serif;
-       font-variation-settings: "SOFT" 42; letter-spacing: -0.02em; margin: 0 0 1rem; text-wrap: balance; }
-  p { margin: 0 0 1rem; color: var(--ink2); text-wrap: pretty; }
-  a { color: var(--accent); text-underline-offset: 0.2em; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
-</style>
+<meta name="theme-color" content="#0C1C18">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=32c878e344">
+<style>:root{--ground:#0C1C18;--bg:#0C1C18;--surface:#132822;--surface-alt:#19332B;--panel:#132822;--ink:#F3EFE6;--ink2:#B7CBC2;--ink3:#92AEA4;--dim:#B7CBC2;--accent:#E2B862;--amber:#E2B862;--save:#5EDB9E;--teal:#5EDB9E;--sky:#E2B862;--cost:#F0785A;--coral:#F0785A;--rule:rgba(226,184,98,0.28);--line:rgba(226,184,98,0.28);--rule-soft:rgba(255,255,255,0.14);--surface-save:rgba(94,219,158,0.10);--surface-cost:rgba(240,120,90,0.10);--water:#071313;--land:#162E28;--shore:#4F7568;--rgb:12,28,24;--accent-rgb:226,184,98;--save-rgb:94,219,158;--cost-rgb:240,120,90;}</style>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="My Kind of Place">
+<meta property="og:title" content="My Kind of Place">
+<meta property="og:description" content="Impartial, cited data on where to live. Each video gets a page with its numbers, comparisons and every source behind them.">
+<meta property="og:url" content="https://mykindof.place/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="My Kind of Place">
+<meta name="twitter:description" content="Impartial, cited data on where to live. Each video gets a page with its numbers, comparisons and every source behind them.">
+<script src="assets/site.js?v=129bf01a93" defer></script>
 </head>
 <body>
-<main>
-  <h1>My Kind of Place</h1>
-  <p>Impartial, cited data on where to live. Each video gets a page here with its numbers, comparisons and every source behind them.</p>
-  <p>The first page is on its way. Until then, the videos are on <a href="https://www.youtube.com/@MyKindofPlace">YouTube</a>.</p>
+<a class="skip-link visually-hidden" href="#main">Skip to content</a>
+<header class="masthead">
+<div class="wrap">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="#E2B862" stroke-width="1.6"/><path d="M12 4.5L14.3 12L12 19.5L9.7 12L12 4.5Z" fill="#E2B862"/><circle cx="12" cy="12" r="1.5" fill="#0C1C18"/></svg><span>My Kind of Place</span></a>
+
+<nav aria-label="Elsewhere"><a href="https://www.youtube.com/@MyKindofPlace">Videos on YouTube</a></nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="top-h">
+<h1 id="top-h">My Kind of Place</h1>
+<p class="dek">Impartial, cited data on where to live. Each video gets a page with its numbers, comparisons and every source behind them.</p>
+</section>
+<section aria-labelledby="eps-h">
+<h2 id="eps-h">Episodes</h2>
+<ul class="episodes" role="list"><li class="ep-card">
+<a href="seattle-metro/" tabindex="-1" aria-hidden="true"><img src="seattle-metro/img/card.webp" width="640" height="336" alt="" loading="lazy" decoding="async"></a>
+<div>
+<h2><a href="seattle-metro/">Priced out of Seattle? Five areas compared all-in</a></h2>
+<p>Kitsap, the Puyallup Valley, Lake Stevens and Marysville, Olympia, and South Whidbey next to Seattle, priced all-in with the commute, plus the real catch in each one.</p>
+<p class="muted">Episode 01 · Seattle Metro · data as of Oct 2026</p>
+</div>
+</li></ul>
+</section>
 </main>
+<footer class="site-foot">
+<div class="wrap">
+
+<p>This page is general information, not advice for your personal situation.</p>
+
+<p><a href="https://www.youtube.com/@MyKindofPlace">My Kind of Place on YouTube</a> · <a href="./">All episodes</a> · <span class="url">mykindof.place</span></p>
+</div>
+</footer>
 </body>
 </html>
