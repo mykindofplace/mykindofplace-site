@@ -1,6 +1,7 @@
 // Progressive enhancement only: the page reads fully without this file.
 // 1. Sortable comparison table: header buttons are added here, since they would do nothing without script.
 // 2. Video facade: nothing loads from YouTube until the viewer clicks play.
+// 3. Email sign-up: keeps aria-invalid and the error link in step with :user-invalid, and stops double posts.
 (() => {
   const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
   const icon = '<svg class="sort-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2 10 8H2Z" fill="currentColor"/></svg>';
@@ -54,5 +55,23 @@
       link.replaceWith(frame);
       frame.focus();
     });
+  }
+
+  for (const form of document.querySelectorAll("form[data-signup]")) {
+    const input = form.querySelector('input[type="email"]');
+    const button = form.querySelector('button[type="submit"]');
+    const hint = input.getAttribute("aria-describedby") || "";
+    const sync = () => {
+      let bad = false;
+      try { bad = input.matches(":user-invalid"); } catch { bad = !input.validity.valid; }
+      input.setAttribute("aria-invalid", bad ? "true" : "false");
+      input.setAttribute("aria-describedby", bad ? `${hint} ${input.dataset.error}`.trim() : hint);
+    };
+    input.setAttribute("aria-invalid", "false");
+    input.addEventListener("blur", sync);
+    input.addEventListener("invalid", sync);
+    input.addEventListener("input", () => { if (input.getAttribute("aria-invalid") === "true") sync(); });
+    form.addEventListener("submit", () => { button.disabled = true; });  // fires only for a valid address
+    addEventListener("pageshow", () => { button.disabled = false; });  // back from the service's page
   }
 })();
