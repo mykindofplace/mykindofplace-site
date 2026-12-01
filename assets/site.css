@@ -138,6 +138,7 @@ a:hover { text-decoration-thickness: 2px; }
   min-block-size: 2.75rem;
 }
 .brand svg { flex: none; }
+.logo .g { fill: var(--accent); }
 .masthead .ctx { color: var(--ink2); font-size: 0.9375rem; }
 .masthead nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
 .masthead nav a { display: inline-block; padding-block: 0.5rem; font-size: 0.9375rem; }

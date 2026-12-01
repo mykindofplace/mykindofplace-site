@@ -14,7 +14,7 @@
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
 
-  /* Atlas "national" variant (VARIANT.md): deep navy paper, parchment ink, brass signal. Belongs to no region. */
+  /* Atlas "national" variant (docs/design_variant_national.md): deep navy paper, parchment ink, the logo's gold. Belongs to no region. */
   --color-paper: oklch(20.5% 0.048 264);   /* #0C162D  Atlas --bg */
   --color-paper-2: oklch(24.5% 0.054 264); /* #131F3A  Atlas --surface */
   --color-paper-3: oklch(29% 0.058 264);   /* #1C2A48  raised well */
@@ -22,8 +22,8 @@
   --color-ink-2: oklch(85% 0.03 262);      /* #C3CEE2  Atlas --ink2 */
   --color-muted: oklch(76% 0.04 262);      /* #A3B2CB  Atlas --ink3 */
   --color-rule: oklch(39% 0.05 264);       /* #374560  hairlines */
-  --color-accent: oklch(80.5% 0.105 82);   /* #E1B96D  Atlas --accent, brass */
-  --color-accent-ink: oklch(20% 0.02 80);  /* #1B150B  text on brass */
+  --color-accent: oklch(77.39% 0.143 77.05); /* #E8A838  the logo gold (8.6:1 on paper) */
+  --color-accent-ink: oklch(20% 0.02 80);  /* #1B150B  text on gold, 8.7:1 */
   --color-focus: oklch(83% 0.15 84);       /* #F5BE3F */
   --color-save: oklch(84% 0.12 165);       /* #77E3B7  Atlas --save */
   --color-cost: oklch(74% 0.13 38);        /* #F08C6D  Atlas --cost */
