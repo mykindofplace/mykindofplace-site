@@ -451,59 +451,8 @@ details.transcript[open] summary { border-bottom: 1px solid var(--rule); }
   cursor: pointer;
 }
 .btn:hover { background: var(--ink); border-color: var(--ink); }
-.btn.ghost { background: transparent; color: var(--accent); }
-.btn.ghost:hover { background: rgba(var(--accent-rgb), 0.12); border-color: var(--accent); }
 .btn:disabled { opacity: 0.6; cursor: progress; }
 
-/* Home page */
-.home-hero h1 { font-size: clamp(2.25rem, 1.5rem + 3.4vw, 4rem); max-width: 18ch; }
-.home-hero .dek { max-width: var(--read); }
-.hero-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0; }
-.episodes {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 1.25rem;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-}
-.episodes > li { container-type: inline-size; }
-.ep-card {
-  position: relative;
-  display: grid;
-  gap: 0.75rem 1.5rem;
-  align-content: start;
-  block-size: 100%;
-  padding: 1rem;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  background: var(--surface);
-}
-.ep-card > img { inline-size: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 0.5rem; background: var(--bg); }
-.ep-card h3 { font-size: clamp(1.375rem, 1.2rem + 0.9vw, 1.875rem); margin: 0; }
-.ep-card h3 a { color: var(--ink); text-decoration: none; }
-.ep-card a.card-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
-.ep-card a.card-link:focus-visible { outline: none; }
-.ep-card:has(a.card-link:focus-visible) { outline: 3px solid var(--accent); outline-offset: 3px; }
-.ep-card:has(a.card-link:hover) { border-color: var(--accent); }
-.ep-card:has(a.card-link:hover) h3 a { text-decoration: underline; }
-.ep-card > div { display: grid; gap: 0.5rem; }
-.ep-card p { margin: 0; color: var(--ink2); }
-.ep-card .meta { color: var(--ink3); font-size: 0.9375rem; }
-@container (min-width: 40rem) {
-  .ep-card:has(> img) { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; padding: 1.25rem; }
-  .ep-card:has(> img) > img { grid-row: 1 / span 2; }
-  .ep-card:has(> img) > h3 { align-self: end; }
-  .ep-card:has(> img) > div { align-self: start; }
-}
-.split { display: grid; gap: 1rem 3rem; }
-.split > * { min-width: 0; }
-.method, .coming { list-style: none; padding: 0; margin: 0 0 1.25rem; border-top: 1px solid var(--rule); }
-.method li, .coming li { padding-block: 0.75rem; border-bottom: 1px solid var(--rule-soft); }
-.method li::before { content: ""; inline-size: 0.5rem; block-size: 0.5rem; margin-block-start: 0.6em; border-radius: 50%; background: var(--save); }
-.method li, .coming li { display: grid; grid-template-columns: 1.25rem 1fr; gap: 0.5rem; }
-.coming li::before { content: ""; inline-size: 0.5rem; block-size: 0.5rem; margin-block-start: 0.6em; border-radius: 50%; border: 1.5px solid var(--accent); }
-h2 .tag { vertical-align: middle; font-family: var(--sans); letter-spacing: 0; }
 .tag {
   display: inline-block;
   padding: 0.0625rem 0.5rem;
@@ -516,7 +465,7 @@ h2 .tag { vertical-align: middle; font-family: var(--sans); letter-spacing: 0; }
 }
 .src-list .tag { border: 0; padding: 0; font-weight: 400; font-size: 0.875rem; }
 
-/* Email sign-up (home page section and the episode page band) */
+/* Email sign-up (the episode page band) */
 .signup {
   max-width: 40rem;
   padding: clamp(1.25rem, 1rem + 1.2vw, 2rem);
@@ -555,7 +504,6 @@ h2 .tag { vertical-align: middle; font-family: var(--sans); letter-spacing: 0; }
   :root { --gutter: 2rem; }
   .rules div, .env div { grid-template-columns: 11rem 1fr; gap: 1rem; }
   .two-col { grid-template-columns: 1fr 1.1fr; gap: 3rem; }
-  .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
   .band-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
 }
 @media (min-width: 64rem) {
@@ -569,7 +517,7 @@ h2 .tag { vertical-align: middle; font-family: var(--sans); letter-spacing: 0; }
 }
 @media (forced-colors: active) {
   .bars .fill, .sd-bar, .dot-fill, .dot-knob { forced-color-adjust: none; }
-  .btn, .ep-card, .signup, .tag { border-color: CanvasText; }
+  .btn, .signup, .tag { border-color: CanvasText; }
 }
 @media print {
   .masthead nav, .toc, .facade .play { display: none; }
