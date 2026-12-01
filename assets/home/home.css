@@ -24,7 +24,8 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
 .masthead__nav a { color: var(--color-ink-2); text-decoration: none; white-space: nowrap; padding-block: var(--space-xs); transition: color var(--dur-short) var(--ease-out); }
 .masthead__nav a:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); }
 .wordmark { display: inline-flex; align-items: center; gap: var(--space-xs); color: var(--color-ink); text-decoration: none; font: 600 var(--text-xl)/1 var(--font-display); letter-spacing: -0.015em; white-space: nowrap; }
-.wordmark__mark { color: var(--color-accent); flex-shrink: 0; }
+.wordmark__mark { color: var(--color-ink); flex-shrink: 0; margin-block: -3px; }
+.wordmark__mark .g, .foot__mark .g { fill: var(--color-accent); }
 
 /* ---------- Hero: Stage, the atlas on seven columns bleeding off the edge ---------- */
 .hero { display: grid; align-items: center; min-height: calc(100svh - var(--masthead-h)); padding-block: var(--space-2xl); }
@@ -112,7 +113,8 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
 
 /* Footer: the mast */
 .foot { padding-block: var(--space-3xl) var(--space-2xl); background: var(--color-paper-2); border-top: var(--rule-hair) solid var(--color-rule); }
-.foot__mark { font: 600 var(--text-display)/1 var(--font-display); letter-spacing: -0.03em; color: var(--color-ink); }
+.foot__mark { display: flex; align-items: center; gap: 0.28em; font: 600 var(--text-display)/1 var(--font-display); letter-spacing: -0.03em; color: var(--color-ink); }
+.foot__mark svg { flex: none; width: 1.15em; height: 1.15em; }
 .foot__line { margin-top: var(--space-lg); font-size: var(--text-lead); color: var(--color-ink-2); max-width: 60ch; }
 .foot__links { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-xl); margin: var(--space-xl) 0 0; padding: var(--space-lg) 0 0; list-style: none; border-top: var(--rule-hair) solid var(--color-rule); }
 .foot__links a { color: var(--color-accent); }
@@ -154,7 +156,7 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
   .episode__meta > div { padding-right: var(--space-md); }
   .episode__meta > div + div { padding-left: var(--space-md); }
 }
-/* Four links no longer fit one row under 24rem: each pair takes its own centred row, in page order */
+/* Four links no longer fit one row under 24rem: each pair takes its own centered row, in page order */
 @media (max-width: 24rem) {
   .masthead__bar { grid-template-areas: "mark" "left" "right"; grid-template-columns: minmax(0, 1fr); }
   .masthead__nav, .masthead__nav--right { justify-content: center; }
