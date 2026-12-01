@@ -12,7 +12,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/fraunces-600-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/home/home.css?v=20261201a">
+<link rel="stylesheet" href="assets/home/home.css?v=7443aaec35">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="My Kind of Place">
 <meta property="og:title" content="My Kind of Place: what a place really costs, with receipts">
@@ -22,11 +22,12 @@
 <meta property="og:image" content="https://mykindof.place/assets/social-home.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="My Kind of Place">
+<meta property="og:image:alt" content="My Kind of Place: What a place really costs, with receipts. A map of the United States with every state and county boundary.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="My Kind of Place: what a place really costs, with receipts">
 <meta name="twitter:description" content="Videos and pages that compare places to live on the same public-data yardstick, with the catch in each place upfront and every number linked to its source.">
 <meta name="twitter:image" content="https://mykindof.place/assets/social-home.jpg">
+<meta name="twitter:image:alt" content="My Kind of Place: What a place really costs, with receipts. A map of the United States with every state and county boundary.">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -34,7 +35,7 @@
 <header class="masthead">
   <div class="container masthead__bar">
     <nav class="masthead__nav masthead__nav--left" aria-label="Sections">
-      <a href="#building">What we&rsquo;re building</a>
+      <a href="#building">What we’re building</a>
       <a href="#episodes">Episodes</a>
     </nav>
     <a class="wordmark" href="./" aria-current="page" aria-label="My Kind of Place, home">
@@ -50,12 +51,11 @@
 
 <main id="main">
 
-<!-- HERO: the brand line beside the atlas. Copy: site/content.toml [home]. No region is marked on the map. -->
 <section class="hero" aria-labelledby="top-h">
   <div class="container hero__grid">
     <div class="hero__text">
       <h1 id="top-h">What a place really costs, with receipts.</h1>
-      <p class="lead hero__lead">We&rsquo;re building one sourced cost comparison for every place in the US. The videos are the first part of it.</p>
+      <p class="lead hero__lead">We’re building one sourced cost comparison for every place in the US. The videos are the first part of it.</p>
       <p class="hero__actions">
         <a class="btn" href="seattle-metro/">See the latest episode</a>
         <a class="btn btn--quiet" href="https://www.youtube.com/@MyKindofPlace?sub_confirmation=1">Subscribe on YouTube</a>
@@ -72,11 +72,10 @@
   </div>
 </section>
 
-<!-- WHAT WE'RE BUILDING: owner-approved copy (2026-11-30). Plans only, no dates. Replaces "What's coming"; #coming kept for old links. -->
 <section id="building" class="section building" aria-labelledby="building-h">
   <div class="container" id="coming">
     <div class="building__head">
-      <h2 id="building-h">What we&rsquo;re building</h2>
+      <h2 id="building-h">What we’re building</h2>
       <p class="lead">One set of sourced numbers for every place in the country, and two ways to use it. These are plans. There are no dates yet.</p>
     </div>
     <div class="building__cols">
@@ -93,7 +92,7 @@
       </section>
       <section class="plan" aria-labelledby="plan-agents-h">
         <h3 id="plan-agents-h">For real estate agents</h3>
-        <p class="plan__line">Answer &ldquo;what does it really cost to live here?&rdquo; with sourced numbers under your own name.</p>
+        <p class="plan__line">Answer “what does it really cost to live here?” with sourced numbers under your own name.</p>
         <ul class="plan__list" role="list">
           <li><h4>Video kits</h4><p>Charts, maps and a sourced script to cut into your own videos.</p></li>
           <li><h4>Area reports</h4><p>Brochures and one-page cost sheets with your name and logo.</p></li>
@@ -107,7 +106,6 @@
   </div>
 </section>
 
-<!-- EPISODES: one card per episode, newest first. Data: episodes/<slug>/site.json + scenes.json. -->
 <section id="episodes" class="section episodes" aria-labelledby="eps-h">
   <div class="container">
     <h2 id="eps-h">Episodes</h2>
@@ -135,9 +133,7 @@
   </div>
 </section>
 
-<!-- HOW WE COMPARE: copy from content.toml [home.method]. SIGNATURE: the receipt, Episode 01's worked example.
-     Figures and source anchors from episodes/01-seattle-metro (claims.json); refresh them with the data. -->
-<section id="how" class="section how" aria-labelledby="how-h">
+<section id="how" class="section how" data-scenes="s02" aria-labelledby="how-h">
   <div class="container">
     <div class="how__head">
       <h2 id="how-h">How we compare places</h2>
@@ -172,7 +168,7 @@
     <div class="foot__fine">
       <p>This page is general information, not advice for your personal situation.</p>
       <p>No cookies, no trackers.</p>
-      <p data-credits>Map: U.S. Census Bureau cartographic boundary files, 2024.</p>
+      <p data-credits data-gate="cite">Map: U.S. Census Bureau cartographic boundary files, 2024.</p>
     </div>
   </div>
 </footer>
