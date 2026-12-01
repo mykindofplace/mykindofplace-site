@@ -3,95 +3,178 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Kind of Place: straight answers about where to live</title>
+<title>My Kind of Place: what a place really costs, with receipts</title>
 <meta name="description" content="Videos and pages that compare places to live on the same public-data yardstick, with the catch in each place upfront and every number linked to its source.">
 <link rel="canonical" href="https://mykindof.place/">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0C1C18">
+<meta name="theme-color" content="#0C162D">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/fraunces-600-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=1b6fb45e09">
-<style>:root{--ground:#0C1C18;--bg:#0C1C18;--surface:#132822;--surface-alt:#19332B;--panel:#132822;--ink:#F3EFE6;--ink2:#B7CBC2;--ink3:#92AEA4;--dim:#B7CBC2;--accent:#E2B862;--amber:#E2B862;--save:#5EDB9E;--teal:#5EDB9E;--sky:#E2B862;--cost:#F0785A;--coral:#F0785A;--rule:rgba(226,184,98,0.28);--line:rgba(226,184,98,0.28);--rule-soft:rgba(255,255,255,0.14);--surface-save:rgba(94,219,158,0.10);--surface-cost:rgba(240,120,90,0.10);--water:#071313;--land:#162E28;--shore:#4F7568;--rgb:12,28,24;--accent-rgb:226,184,98;--save-rgb:94,219,158;--cost-rgb:240,120,90;}</style>
+<link rel="stylesheet" href="assets/home/home.css?v=20261201a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="My Kind of Place">
-<meta property="og:title" content="My Kind of Place: straight answers about where to live">
+<meta property="og:title" content="My Kind of Place: what a place really costs, with receipts">
 <meta property="og:description" content="Videos and pages that compare places to live on the same public-data yardstick, with the catch in each place upfront and every number linked to its source.">
 <meta property="og:url" content="https://mykindof.place/">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://mykindof.place/assets/social-home.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="My Kind of Place: Straight answers about where to live, with every number sourced.">
+<meta property="og:image:alt" content="My Kind of Place">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="My Kind of Place: straight answers about where to live">
+<meta name="twitter:title" content="My Kind of Place: what a place really costs, with receipts">
 <meta name="twitter:description" content="Videos and pages that compare places to live on the same public-data yardstick, with the catch in each place upfront and every number linked to its source.">
 <meta name="twitter:image" content="https://mykindof.place/assets/social-home.jpg">
-<meta name="twitter:image:alt" content="My Kind of Place: Straight answers about where to live, with every number sourced.">
-<script src="assets/site.js?v=fe4980321a" defer></script>
 </head>
 <body>
-<a class="skip-link visually-hidden" href="#main">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
+
 <header class="masthead">
-<div class="wrap">
-<a class="brand" href="./" aria-current="page"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="#E2B862" stroke-width="1.6"/><path d="M12 4.5L14.3 12L12 19.5L9.7 12L12 4.5Z" fill="#E2B862"/><circle cx="12" cy="12" r="1.5" fill="#0C1C18"/></svg><span>My Kind of Place</span></a>
-
-<nav aria-label="Site"><ul role="list"><li><a href="#episodes">Episodes</a></li><li><a href="#how">How we compare</a></li><li><a href="#coming">What&#x27;s coming</a></li><li><a href="https://www.youtube.com/@MyKindofPlace">YouTube</a></li></ul></nav>
-</div>
+  <div class="container masthead__bar">
+    <nav class="masthead__nav masthead__nav--left" aria-label="Sections">
+      <a href="#building">What we&rsquo;re building</a>
+      <a href="#episodes">Episodes</a>
+    </nav>
+    <a class="wordmark" href="./" aria-current="page" aria-label="My Kind of Place, home">
+      <svg class="wordmark__mark" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 4.5L14.3 12L12 19.5L9.7 12L12 4.5Z" fill="currentColor"/></svg>
+      <span>My Kind of Place</span>
+    </a>
+    <nav class="masthead__nav masthead__nav--right" aria-label="More">
+      <a href="#how">How we compare</a>
+      <a href="https://www.youtube.com/@MyKindofPlace">YouTube</a>
+    </nav>
+  </div>
 </header>
-<main id="main" class="wrap">
-<section class="hero home-hero" aria-labelledby="top-h">
-<h1 id="top-h">Straight answers about where to live, with every number sourced.</h1>
-<p class="dek">My Kind of Place makes videos and web pages that compare places to live on the same public-data yardstick. Each one prices a typical home all-in and shows the catch in every place upfront, so you can weigh the tradeoffs yourself. It is impartial consumer information. We do not sell homes or loans.</p>
-<p class="hero-links"><a class="btn" href="seattle-metro/">See the latest episode</a><a class="btn ghost" href="https://www.youtube.com/@MyKindofPlace?sub_confirmation=1">Subscribe on YouTube</a></p>
+
+<main id="main">
+
+<!-- HERO: the brand line beside the atlas. Copy: site/content.toml [home]. No region is marked on the map. -->
+<section class="hero" aria-labelledby="top-h">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <h1 id="top-h">What a place really costs, with receipts.</h1>
+      <p class="lead hero__lead">We&rsquo;re building one sourced cost comparison for every place in the US. The videos are the first part of it.</p>
+      <p class="hero__actions">
+        <a class="btn" href="seattle-metro/">See the latest episode</a>
+        <a class="btn btn--quiet" href="https://www.youtube.com/@MyKindofPlace?sub_confirmation=1">Subscribe on YouTube</a>
+      </p>
+      <p class="hero__note">Impartial consumer information. We do not sell homes or loans.</p>
+    </div>
+    <figure class="atlas">
+      <div class="atlas__map" role="img" aria-label="Map of the United States with every state and county boundary">
+        <span class="atlas__layer atlas__land"></span>
+        <span class="atlas__layer atlas__counties"></span>
+        <span class="atlas__layer atlas__states"></span>
+      </div>
+    </figure>
+  </div>
 </section>
-<section id="episodes" aria-labelledby="eps-h">
-<h2 id="eps-h">Episodes</h2>
-<ul class="episodes" role="list"><li><article class="ep-card">
-<img src="seattle-metro/img/card.webp" width="640" height="360" alt="" srcset="seattle-metro/img/card.webp 640w, seattle-metro/img/card-1280.webp 1280w" sizes="(min-width: 48rem) 36rem, 100vw" decoding="async">
-<h3><a class="card-link" href="seattle-metro/">Priced out of Seattle? Five areas compared all-in</a></h3>
-<div>
-<p>Kitsap, the Puyallup Valley, Lake Stevens and Marysville, Olympia, and South Whidbey next to Seattle, priced all-in with the commute, plus the real catch in each one.</p>
-<p class="meta">Episode 01 · Seattle Metro · Data as of Oct 2026</p>
-</div>
-</article></li></ul>
+
+<!-- WHAT WE'RE BUILDING: owner-approved copy (2026-11-30). Plans only, no dates. Replaces "What's coming"; #coming kept for old links. -->
+<section id="building" class="section building" aria-labelledby="building-h">
+  <div class="container" id="coming">
+    <div class="building__head">
+      <h2 id="building-h">What we&rsquo;re building</h2>
+      <p class="lead">One set of sourced numbers for every place in the country, and two ways to use it. These are plans. There are no dates yet.</p>
+    </div>
+    <div class="building__cols">
+      <section class="plan" aria-labelledby="plan-buyers-h">
+        <h3 id="plan-buyers-h">For people choosing where to live</h3>
+        <p class="plan__line">Compare any places on your own numbers, and see the catch in each one before you visit.</p>
+        <ul class="plan__list" role="list">
+          <li><h4>Your numbers</h4><p>Your down payment, your rate, your commute days.</p></li>
+          <li><h4>Your towns</h4><p>Pick any places and see them side by side.</p></li>
+          <li><h4>The catch</h4><p>Schools, safety, hazards, hospitals and internet, next to the cost.</p></li>
+          <li><h4>The receipts</h4><p>Every number links to its source and shows when it was last refreshed.</p></li>
+          <li><h4>Data access</h4><p>Your AI assistant or your own tools can use the same numbers through MCP or an API.</p></li>
+        </ul>
+      </section>
+      <section class="plan" aria-labelledby="plan-agents-h">
+        <h3 id="plan-agents-h">For real estate agents</h3>
+        <p class="plan__line">Answer &ldquo;what does it really cost to live here?&rdquo; with sourced numbers under your own name.</p>
+        <ul class="plan__list" role="list">
+          <li><h4>Video kits</h4><p>Charts, maps and a sourced script to cut into your own videos.</p></li>
+          <li><h4>Area reports</h4><p>Brochures and one-page cost sheets with your name and logo.</p></li>
+          <li><h4>A calculator for your site</h4><p>The same monthly cost math on your own pages.</p></li>
+          <li><h4>The same receipts</h4><p>Every number keeps its source, so you point at cited data, not opinion.</p></li>
+          <li><h4>Data access</h4><p>Your site, your tools and your AI assistant can use the same numbers through MCP or an API.</p></li>
+        </ul>
+      </section>
+    </div>
+    <div class="building__close"><p>Buyers and agents get the same numbers, each backed by a national or local source and clearly cited, so you always know where it came from.</p></div>
+  </div>
 </section>
-<section id="how" aria-labelledby="how-h">
-<div class="split">
-<div>
-<h2 id="how-h">How we compare places</h2>
-<p class="sec-intro">Every place gets one all-in monthly figure, built the same way everywhere:</p>
-</div>
-<div>
-<ul class="method" role="list"><li>Mortgage on a typical home value, with the same down payment and the current average rate</li><li>Property tax at the official county rate</li><li>Homeowners insurance at the state average premium</li><li>Utilities: electric, heating, water and sewer</li><li>The commute to the main job center, at real fares and fuel</li></ul>
-<p>Every input comes from a public source, government data first, and every number on an episode page links to its source. The method is the same in every place, so the gaps come from the places, not the math.</p><p>Then we show what one monthly figure leaves out: schools, safety, hazards, hospitals, internet, and the catch in each place.</p>
-</div>
-</div>
+
+<!-- EPISODES: one card per episode, newest first. Data: episodes/<slug>/site.json + scenes.json. -->
+<section id="episodes" class="section episodes" aria-labelledby="eps-h">
+  <div class="container">
+    <h2 id="eps-h">Episodes</h2>
+    <ul class="episodes__list" role="list">
+      <li class="episode">
+        <figure class="episode__figure">
+          <a class="episode__shot" href="seattle-metro/" tabindex="-1" aria-hidden="true" data-slot="episode-01" data-kind="product" data-alt="The top of the episode page at desktop width: title, savings range and the map">
+            <picture>
+              <source media="(max-width: 40rem)" srcset="assets/home/img/episode-01-page-phone.webp" width="780" height="975">
+              <img src="assets/home/img/episode-01-page-1600.webp" srcset="assets/home/img/episode-01-page-960.webp 960w, assets/home/img/episode-01-page-1600.webp 1600w" sizes="(min-width: 60rem) 55vw, 100vw" width="1600" height="1000" alt="" loading="lazy" decoding="async">
+            </picture>
+          </a>
+        </figure>
+        <div class="episode__text">
+          <h3><a class="episode__link" href="seattle-metro/">Priced out of Seattle? Five areas compared all-in</a></h3>
+          <p class="episode__dek">Kitsap, the Puyallup Valley, Lake Stevens and Marysville, Olympia, and South Whidbey next to Seattle, priced all-in with the commute, plus the real catch in each one.</p>
+          <dl class="episode__meta">
+            <div><dt>Episode</dt><dd class="num">01</dd></div>
+            <div><dt>Area</dt><dd>Seattle metro</dd></div>
+            <div><dt>Data as of</dt><dd>October 2026</dd></div>
+          </dl>
+        </div>
+      </li>
+    </ul>
+  </div>
 </section>
-<section id="coming" aria-labelledby="coming-h">
-<div class="split">
-<div>
-<h2 id="coming-h">What&#x27;s coming <span class="tag">Planned</span></h2>
-<p class="sec-intro">These are plans, not features you can use yet. There are no dates.</p>
-</div>
-<ul class="coming" role="list"><li>Run your own numbers: your down payment, your rate, your commute days.</li><li>Pick your own towns and see them side by side.</li><li>Numbers refreshed as the sources update, with the date on every page.</li><li>More places.</li></ul>
-</div>
+
+<!-- HOW WE COMPARE: copy from content.toml [home.method]. SIGNATURE: the receipt, Episode 01's worked example.
+     Figures and source anchors from episodes/01-seattle-metro (claims.json); refresh them with the data. -->
+<section id="how" class="section how" aria-labelledby="how-h">
+  <div class="container">
+    <div class="how__head">
+      <h2 id="how-h">How we compare places</h2>
+      <p class="lead">Every place gets one all-in monthly figure, built the same way everywhere, so the gaps come from the places, not the math. Every input comes from a public source, government data first.</p>
+    </div>
+    <table class="ledger">
+      <caption>Worked example from episode 01: Seattle, October 2026, on a typical home value of <span class="num">$818k</span>. Data Provided by Zillow Group</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">Built the same everywhere</th><th scope="col">Seattle source</th><th scope="col" class="ledger__fig">A month</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Principal and interest</th><td>A typical home value, the same down payment, the current average rate</td><td class="ledger__src"><a href="seattle-metro/#src-zillow-zhvi-city">Zillow Home Value Index</a>; <a href="seattle-metro/#src-fred-mortgage30us">Freddie Mac via FRED</a>, 20% down, 30-year fixed, 7.21%</td><td class="ledger__fig num">$4,449</td></tr>
+        <tr><th scope="row">Property tax</th><td>The official county rate</td><td class="ledger__src"><a href="seattle-metro/#src-wa-dor-property-tax-2025">WA Dept. of Revenue, 2025</a></td><td class="ledger__fig num">$565</td></tr>
+        <tr><th scope="row">Homeowners insurance</th><td>The state average premium</td><td class="ledger__src"><a href="seattle-metro/#src-naic-homeowners-state-2023">NAIC 2023 Washington average</a></td><td class="ledger__fig num">$103</td></tr>
+        <tr><th scope="row">Utilities</th><td>Electric, heating, water and sewer</td><td class="ledger__src"><a href="seattle-metro/#sources-seattle">EIA and 2026 local rates</a></td><td class="ledger__fig num">$323</td></tr>
+        <tr><th scope="row">Commute</th><td>To the main job center, at real fares and fuel</td><td class="ledger__src"><a href="seattle-metro/#src-local-transit-fares-2026">Transit fares</a></td><td class="ledger__fig num">$78</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row" colspan="3">All-in, a month</th><td class="ledger__total num">$5,518</td></tr></tfoot>
+    </table>
+  </div>
 </section>
-<section class="signup-sec" aria-labelledby="updates-h"><div id="updates" class="signup" data-signup-state="soon">
-<h2 id="updates-h">Email updates</h2>
-<p>Email updates are opening soon. Until then, subscribe on YouTube to hear about new episodes.</p>
-<p class="signup-cta"><a class="btn" href="https://www.youtube.com/@MyKindofPlace?sub_confirmation=1">Subscribe on YouTube</a></p>
-</div></section>
+
 </main>
-<footer class="site-foot">
-<div class="wrap">
 
-<p>This page is general information, not advice for your personal situation.</p>
-<p>No cookies, no trackers.</p>
-
-<p><a href="https://www.youtube.com/@MyKindofPlace">My Kind of Place on YouTube</a> · <a href="#episodes">All episodes</a> · <span class="url">mykindof.place</span></p>
-</div>
+<footer class="foot">
+  <div class="container">
+    <p class="foot__mark">My Kind of Place</p>
+    <p class="foot__line">Videos and web pages that compare places to live on the same public-data yardstick.</p>
+    <ul class="foot__links" role="list">
+      <li><a href="https://www.youtube.com/@MyKindofPlace">My Kind of Place on YouTube</a></li>
+      <li><a href="#episodes">All episodes</a></li>
+      <li><span class="url">mykindof.place</span></li>
+    </ul>
+    <div class="foot__fine">
+      <p>This page is general information, not advice for your personal situation.</p>
+      <p>No cookies, no trackers.</p>
+      <p data-credits>Map: U.S. Census Bureau cartographic boundary files, 2024.</p>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
