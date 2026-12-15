@@ -111,6 +111,19 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
 .ledger tfoot th { text-align: left; vertical-align: baseline; font-size: var(--text-md); font-weight: 400; color: var(--color-ink-2); }
 .ledger__total { text-align: right; font: 600 var(--text-figure)/1 var(--font-display); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--color-ink); }
 
+/* Text pages (privacy): each section a heading beside its reading column, one hairline between sections */
+.doc { padding-block: var(--space-2xl) var(--section-gap-s); }
+.doc__head { display: grid; gap: var(--space-lg); padding-bottom: var(--space-2xl); }
+.doc__head h1 { font-size: var(--text-display-s); }
+.doc__list { border-top: var(--rule-hair) solid var(--color-ink-2); }
+.doc__sec { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--gap-columns); align-items: baseline; padding-block: var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.doc__sec h2 { font-size: var(--text-xl); line-height: 1.15; max-width: 16ch; }
+.doc__text { display: grid; gap: var(--space-md); font-size: 1.0625rem; }
+.doc__text p { max-width: 62ch; }
+.doc a { color: var(--color-accent); overflow-wrap: anywhere; }
+.doc a:hover { color: var(--color-focus); text-decoration-thickness: 2px; }
+.doc__date { margin-top: var(--space-lg); font-size: var(--text-sm); color: var(--color-muted); }
+
 /* Footer: the mast */
 .foot { padding-block: var(--space-3xl) var(--space-2xl); background: var(--color-paper-2); border-top: var(--rule-hair) solid var(--color-rule); }
 .foot__mark { display: flex; align-items: center; gap: 0.28em; font: 600 var(--text-display)/1 var(--font-display); letter-spacing: -0.03em; color: var(--color-ink); }
@@ -133,6 +146,8 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
 
   .hero { min-height: 0; padding-block: var(--space-2xl) 0; }
   .hero__grid, .episode, .how__head, .building__head { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
+  .doc__sec { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-sm); padding-block: var(--space-lg); }
+  .doc__head { padding-bottom: var(--space-xl); }
   .atlas { margin: 0 calc(-1 * var(--gutter)); }
   .episode__text { padding: 0; }
   .how__head, .building__head { row-gap: var(--space-lg); }
