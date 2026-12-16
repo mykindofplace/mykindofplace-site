@@ -60,7 +60,7 @@
       <h1 id="top-h">What a place really costs, with receipts.</h1>
       <p class="lead hero__lead">We’re building one sourced cost comparison for every place in the US. The videos are the first part of it.</p>
       <p class="hero__actions">
-        <a class="btn" href="seattle-metro/">See the latest episode</a>
+        <a class="btn" href="nyc-metro/">See the latest episode</a>
         <a class="btn btn--quiet" href="https://www.youtube.com/@MyKindofPlace?sub_confirmation=1">Subscribe on YouTube</a>
       </p>
       <p class="hero__note">Impartial consumer information. We do not sell homes or loans.</p>
@@ -114,6 +114,17 @@
     <h2 id="eps-h">Episodes</h2>
     <ul class="episodes__list" role="list">
       <li class="episode">
+        <div class="episode__text">
+          <h3><a class="episode__link" href="nyc-metro/">Priced out of New York City? Five train towns compared all-in</a></h3>
+          <p class="episode__dek">Five areas with a train into Midtown Manhattan, priced all-in next to New York City, plus the real catch in each one.</p>
+          <dl class="episode__meta">
+            <div><dt>Episode</dt><dd class="num">02</dd></div>
+            <div><dt>Area</dt><dd>New York metro</dd></div>
+            <div><dt>Data as of</dt><dd>October 2026</dd></div>
+          </dl>
+        </div>
+      </li>
+      <li class="episode">
         <figure class="episode__figure">
           <a class="episode__shot" href="seattle-metro/" tabindex="-1" aria-hidden="true" data-slot="episode-01" data-kind="product" data-alt="The top of the episode page at desktop width: title, savings range and the map">
             <picture>
@@ -143,16 +154,16 @@
       <p class="lead">Every place gets one all-in monthly figure, built the same way everywhere, so the gaps come from the places, not the math. Every input comes from a public source, government data first.</p>
     </div>
     <table class="ledger">
-      <caption>Worked example from episode 01: Seattle, October 2026, on a typical home value of <span class="num">$818k</span>. Data Provided by Zillow Group</caption>
-      <thead><tr><th scope="col">Line</th><th scope="col">Built the same everywhere</th><th scope="col">Seattle source</th><th scope="col" class="ledger__fig">A month</th></tr></thead>
+      <caption>Worked example from episode 02: New York City, October 2026, on a typical home value of <span class="num">$828k</span>. Data Provided by Zillow Group</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">Built the same everywhere</th><th scope="col">New York City source</th><th scope="col" class="ledger__fig">A month</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Principal and interest</th><td>A typical home value, the same down payment, the current average rate</td><td class="ledger__src"><a href="seattle-metro/#src-zillow-zhvi-city">Zillow Home Value Index</a>; <a href="seattle-metro/#src-fred-mortgage30us">Freddie Mac via FRED</a>, 20% down, 30-year fixed, 7.21%</td><td class="ledger__fig num">$4,449</td></tr>
-        <tr><th scope="row">Property tax</th><td>The official county rate</td><td class="ledger__src"><a href="seattle-metro/#src-wa-dor-property-tax-2025">WA Dept. of Revenue, 2025</a></td><td class="ledger__fig num">$565</td></tr>
-        <tr><th scope="row">Homeowners insurance</th><td>The state average premium</td><td class="ledger__src"><a href="seattle-metro/#src-naic-homeowners-state-2023">NAIC 2023 Washington average</a></td><td class="ledger__fig num">$103</td></tr>
-        <tr><th scope="row">Utilities</th><td>Electric, heating, water and sewer</td><td class="ledger__src"><a href="seattle-metro/#sources-seattle">EIA and 2026 local rates</a></td><td class="ledger__fig num">$323</td></tr>
-        <tr><th scope="row">Commute</th><td>To the main job center, at real fares and fuel</td><td class="ledger__src"><a href="seattle-metro/#src-local-transit-fares-2026">Transit fares</a></td><td class="ledger__fig num">$78</td></tr>
+        <tr><th scope="row">Principal and interest</th><td>A typical home value, the same down payment, the current average rate</td><td class="ledger__src"><a href="nyc-metro/#src-zillow-zhvi-city">Zillow Home Value Index</a>; <a href="nyc-metro/#src-fred-mortgage30us">Freddie Mac via FRED</a>, 20% down, 30-year fixed, 7.21%</td><td class="ledger__fig num">$4,500</td></tr>
+        <tr><th scope="row">Property tax</th><td>The rate owners report paying (Census)</td><td class="ledger__src"><a href="nyc-metro/#src-census-acs5-2024">Census ACS 2020-2024</a></td><td class="ledger__fig num">$580</td></tr>
+        <tr><th scope="row">Homeowners insurance</th><td>The state average premium</td><td class="ledger__src"><a href="nyc-metro/#src-naic-homeowners-state-2023">NAIC 2023 New York average</a></td><td class="ledger__fig num">$150</td></tr>
+        <tr><th scope="row">Utilities</th><td>Electric, heating, water and sewer</td><td class="ledger__src"><a href="nyc-metro/#sources-nyc">EIA and 2026 local rates</a></td><td class="ledger__fig num">$606</td></tr>
+        <tr><th scope="row">Commute</th><td>To the main job center, at real fares and fuel</td><td class="ledger__src"><a href="nyc-metro/#src-local-transit-fares-2026">Subway fare</a></td><td class="ledger__fig num">$78</td></tr>
       </tbody>
-      <tfoot><tr><th scope="row" colspan="3">All-in, a month</th><td class="ledger__total num">$5,518</td></tr></tfoot>
+      <tfoot><tr><th scope="row" colspan="3">All-in, a month</th><td class="ledger__total num">$5,914</td></tr></tfoot>
     </table>
   </div>
 </section>
