@@ -15,7 +15,7 @@
 <link rel="manifest" href="../site.webmanifest">
 <link rel="preload" href="../assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/fraunces-600-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=77fdc8fd87">
+<link rel="stylesheet" href="../assets/site.css?v=c30bc3486d">
 <style>:root{--ground:#0B1A29;--bg:#0B1A29;--surface:#12273D;--surface-alt:#19334F;--panel:#12273D;--ink:#F2F5F8;--ink2:#B4C6D8;--ink3:#8EA8C2;--dim:#B4C6D8;--accent:#E9C46A;--amber:#E9C46A;--save:#5AD9C6;--teal:#5AD9C6;--sky:#E9C46A;--cost:#F2816B;--coral:#F2816B;--rule:rgba(233,196,106,0.28);--line:rgba(233,196,106,0.28);--rule-soft:rgba(255,255,255,0.14);--surface-save:rgba(90,217,198,0.10);--surface-cost:rgba(242,129,107,0.10);--water:#07121E;--land:#152B42;--shore:#4E7394;--rgb:11,26,41;--accent-rgb:233,196,106;--save-rgb:90,217,198;--cost-rgb:242,129,107;}</style>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="My Kind of Place">
@@ -44,7 +44,7 @@
 </div>
 </header>
 <main id="main" class="wrap">
-<section class="hero" data-scenes="s04 s02" aria-labelledby="top-h">
+<section class="hero" data-scenes="s04 s02" data-claims="savings-ladder" aria-labelledby="top-h">
 <div class="hero-grid">
 <div>
 <h1 id="top-h">Priced out of San Francisco?</h1>
@@ -64,12 +64,13 @@
 <section id="video" aria-labelledby="video-h">
 <h2 id="video-h">The video</h2>
 <div class="video-box">
-<a class="facade" href="https://www.youtube.com/watch?v=vQFBHvYNGd4" data-yt="vQFBHvYNGd4" data-title="Buying outside San Francisco: Is the shorter ride worth the higher bill?"><img src="img/poster.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="play"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Play the video</span></a>
+<a class="facade" href="https://www.youtube.com/watch?v=vQFBHvYNGd4" data-yt="vQFBHvYNGd4" data-title="Buying outside San Francisco: Is the shorter ride worth the higher bill?" aria-label="Play the video: Buying outside San Francisco: Is the shorter ride worth the higher bill?"><img src="img/poster.webp" width="1280" height="720" alt="" srcset="img/poster-640.webp 640w, img/poster.webp 1280w" sizes="(min-width: 52rem) 52rem, 100vw" loading="lazy" decoding="async"><span class="play"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Play</span></a>
 </div>
 <p class="note">The player loads from YouTube (privacy-enhanced mode) only after you press play.</p>
 <h3>Chapters</h3>
 <ol class="chapters" role="list"><li><a href="https://www.youtube.com/watch?v=vQFBHvYNGd4&amp;t=0s"><span class="ts mono">0:00</span><span class="ch-name">A shorter ride or a lower bill?</span></a></li><li><a href="https://www.youtube.com/watch?v=vQFBHvYNGd4&amp;t=51s"><span class="ts mono">0:51</span><span class="ch-name">Vallejo or Hayward?</span></a></li><li><a href="https://www.youtube.com/watch?v=vQFBHvYNGd4&amp;t=100s"><span class="ts mono">1:40</span><span class="ch-name">1. Richmond: a train and a fiber check</span></a></li><li><a href="https://www.youtube.com/watch?v=vQFBHvYNGd4&amp;t=247s"><span class="ts mono">4:07</span><span class="ch-name">2. Vallejo: the trip to the boat</span></a></li><li><a href="https://www.youtube.com/watch?v=vQFBHvYNGd4&amp;t=289s"><span class="ts mono">4:49</span><span class="ch-name">3. Santa Rosa: can you walk to the bus?</span></a></li><li><a href="https://www.youtube.com/watch?v=vQFBHvYNGd4&amp;t=336s"><span class="ts mono">5:36</span><span class="ch-name">4. Pittsburg and Antioch: two stations</span></a></li><li><a href="https://www.youtube.com/watch?v=vQFBHvYNGd4&amp;t=417s"><span class="ts mono">6:57</span><span class="ch-name">5. Tracy: the drive before the train</span></a></li><li><a href="https://www.youtube.com/watch?v=vQFBHvYNGd4&amp;t=488s"><span class="ts mono">8:08</span><span class="ch-name">6. Hayward: four minutes</span></a></li><li><a href="https://www.youtube.com/watch?v=vQFBHvYNGd4&amp;t=537s"><span class="ts mono">8:57</span><span class="ch-name">What would change your search?</span></a></li></ol>
 </section>
+
 <section id="yardstick" data-scenes="s03 s02 s11" aria-labelledby="yardstick-h">
 <h2 id="yardstick-h">How we estimated monthly costs</h2>
 <p class="sec-intro">Every area is priced the same way, so the gaps come from the places, not the method.</p>
@@ -258,7 +259,7 @@
 </div>
 <div class="area-grid">
 <div>
-<h3 class="headline">Pittsburg and Antioch runs $4,529 a month</h3>
+<h3 class="headline">Pittsburg and Antioch run $4,529 a month</h3>
 <p>Typical home value $572k across Pittsburg and Antioch. Each line vs. San Francisco:</p>
 <ul class="bars" role="list"><li><span class="lbl">Mortgage P&amp;I <span class="muted">· 7.21%, 20% down</span></span><span class="val">−$4,957/mo</span><span class="track" aria-hidden="true"><span class="fill save" style="display:block;width:100.0%"></span></span></li><li><span class="lbl">Property tax <span class="muted">· 2026-27 sample tax areas</span></span><span class="val">−$992/mo</span><span class="track" aria-hidden="true"><span class="fill save" style="display:block;width:20.0%"></span></span></li><li><span class="lbl">Insurance <span class="muted">· CDI 2026 survey</span></span><span class="val">+$11/mo</span><span class="track" aria-hidden="true"><span class="fill cost" style="display:block;width:0.2%"></span></span></li><li><span class="lbl">Utilities <span class="muted">· five utilities</span></span><span class="val">−$70/mo</span><span class="track" aria-hidden="true"><span class="fill save" style="display:block;width:1.4%"></span></span></li><li><span class="lbl">Commute <span class="muted">· 3 days/wk, Drive + BART Yellow Line</span></span><span class="val">+$228/mo</span><span class="track" aria-hidden="true"><span class="fill cost" style="display:block;width:4.6%"></span></span></li></ul>
 <div class="net"><span>Saves vs. San Francisco</span><span class="big">−$5,780<small class="dim">/mo</small></span></div>
