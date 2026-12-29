@@ -61,7 +61,7 @@
       <h1 id="top-h">What a place really costs, with receipts.</h1>
       <p class="lead hero__lead">We’re building one sourced cost comparison for every place in the US. The videos are the first part of it.</p>
       <p class="hero__actions">
-        <a class="btn" href="sf-bay-area/">See the latest episode</a>
+        <a class="btn" href="boston-metro/">See the latest episode</a>
         <a class="btn btn--quiet" href="https://www.youtube.com/@MyKindofPlace?sub_confirmation=1">Subscribe on YouTube</a>
       </p>
       <p class="hero__note">Impartial consumer information. We do not sell homes or loans.</p>
@@ -116,6 +116,20 @@
     <ul class="episodes__list" role="list">
       <li class="episode">
         <figure class="episode__figure">
+          <a class="facade" href="https://www.youtube.com/watch?v=dLVvU6wTwJk" data-yt="dLVvU6wTwJk" data-title="Priced out of Boston: a condo on the subway or a house on the train?" aria-label="Play the video: Priced out of Boston: a condo on the subway or a house on the train?"><img src="boston-metro/img/poster.webp" width="1280" height="720" alt="" srcset="boston-metro/img/poster-640.webp 640w, boston-metro/img/poster.webp 1280w" sizes="(min-width: 60rem) 55vw, 100vw" loading="lazy" decoding="async"><span class="play"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Play</span></a>
+        </figure>
+        <div class="episode__text">
+          <h3><a class="episode__link" href="boston-metro/">Priced out of Boston: a condo on the subway or a house on the train?</a></h3>
+          <p class="episode__dek">Price a Quincy condo and a Lowell house side by side before you look farther out.</p>
+          <dl class="episode__meta">
+            <div><dt>Episode</dt><dd class="num">04</dd></div>
+            <div><dt>Area</dt><dd>Boston metro</dd></div>
+            <div><dt>Data as of</dt><dd>November 2026</dd></div>
+          </dl>
+        </div>
+      </li>
+      <li class="episode">
+        <figure class="episode__figure">
           <a class="facade" href="https://www.youtube.com/watch?v=vQFBHvYNGd4" data-yt="vQFBHvYNGd4" data-title="Buying outside San Francisco: Is the shorter ride worth the higher bill?" aria-label="Play the video: Buying outside San Francisco: Is the shorter ride worth the higher bill?"><img src="sf-bay-area/img/poster.webp" width="1280" height="720" alt="" srcset="sf-bay-area/img/poster-640.webp 640w, sf-bay-area/img/poster.webp 1280w" sizes="(min-width: 60rem) 55vw, 100vw" loading="lazy" decoding="async"><span class="play"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Play</span></a>
         </figure>
         <div class="episode__text">
@@ -167,16 +181,16 @@
       <p class="lead">Every place gets one all-in monthly figure, built the same way everywhere, so the gaps come from the places, not the math. Every input comes from a public source, government data first.</p>
     </div>
     <table class="ledger">
-      <caption>Worked example from episode 03: San Francisco, November 2026, on a typical home value of <span class="num">$1.48M</span>. Data Provided by Zillow Group</caption>
-      <thead><tr><th scope="col">Line</th><th scope="col">Built the same everywhere</th><th scope="col">San Francisco source</th><th scope="col" class="ledger__fig">A month</th></tr></thead>
+      <caption>Worked example from episode 04: Boston, November 2026, on a typical home value of <span class="num">$835k</span>. Data Provided by Zillow Group</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">Built the same everywhere</th><th scope="col">Boston source</th><th scope="col" class="ledger__fig">A month</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Principal and interest</th><td>A typical home value, the same down payment, the current average rate</td><td class="ledger__src"><a href="sf-bay-area/#src-zillow-zhvi-city">Zillow Home Value Index</a>; <a href="sf-bay-area/#src-fred-mortgage30us">Freddie Mac via FRED</a>, 20% down, 30-year fixed, 7.21%</td><td class="ledger__fig num">$8,064</td></tr>
-        <tr><th scope="row">Property tax</th><td>A new buyer&#x27;s bill (county tax rate book)</td><td class="ledger__src"><a href="sf-bay-area/#src-local-property-tax-new-buyer-2026">San Francisco FY 2026-27 rate and parcel taxes</a></td><td class="ledger__fig num">$1,522</td></tr>
-        <tr><th scope="row">Homeowners insurance</th><td>The state survey&#x27;s median premium for the city, same home</td><td class="ledger__src"><a href="sf-bay-area/#src-local-home-insurance-state-2026">California Department of Insurance 2026 survey</a></td><td class="ledger__fig num">$168</td></tr>
-        <tr><th scope="row">Utilities</th><td>Electric, heating, water and sewer</td><td class="ledger__src"><a href="sf-bay-area/#sources-sf">EIA, PG&amp;E and 2026 local rates</a></td><td class="ledger__fig num">$481</td></tr>
-        <tr><th scope="row">Commute</th><td>To the main job center, at real fares and fuel</td><td class="ledger__src"><a href="sf-bay-area/#src-local-transit-fares-2026">Muni fare</a></td><td class="ledger__fig num">$74</td></tr>
+        <tr><th scope="row">Principal and interest</th><td>A typical home value, the same down payment, the current average rate</td><td class="ledger__src"><a href="boston-metro/#src-zillow-zhvi-city-sfr">Zillow Home Value Index, single-family</a>; <a href="boston-metro/#src-fred-mortgage30us">Freddie Mac via FRED</a>, 20% down, 30-year fixed, 7.15%</td><td class="ledger__fig num">$4,513</td></tr>
+        <tr><th scope="row">Property tax</th><td>A new buyer&#x27;s bill with Boston&#x27;s residential exemption</td><td class="ledger__src"><a href="boston-metro/#src-local-property-tax-new-buyer-2026">Boston FY2027 rate and exemption</a></td><td class="ledger__fig num">$528</td></tr>
+        <tr><th scope="row">Homeowners insurance</th><td>The Massachusetts average premium, not a quote</td><td class="ledger__src"><a href="boston-metro/#src-naic-homeowners-state-2023">NAIC 2023 state average</a></td><td class="ledger__fig num">$178</td></tr>
+        <tr><th scope="row">Utilities</th><td>Electric, heating, water and sewer</td><td class="ledger__src"><a href="boston-metro/#sources-boston">EIA and December 2026 local rates</a></td><td class="ledger__fig num">$373</td></tr>
+        <tr><th scope="row">Commute</th><td>To the main job center, at real fares and fuel</td><td class="ledger__src"><a href="boston-metro/#src-local-transit-fares-2026">MBTA subway fare</a></td><td class="ledger__fig num">$62</td></tr>
       </tbody>
-      <tfoot><tr><th scope="row" colspan="3">All-in, a month</th><td class="ledger__total num">$10,309</td></tr></tfoot>
+      <tfoot><tr><th scope="row" colspan="3">All-in, a month</th><td class="ledger__total num">$5,654</td></tr></tfoot>
     </table>
   </div>
 </section>
